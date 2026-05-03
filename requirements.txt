@@ -1,0 +1,13 @@
+# Python >= 3.10 recommended. Install PyTorch separately for your CUDA/CPU setup:
+#   https://pytorch.org/get-started/locally/
+
+numpy>=1.23
+scipy>=1.10
+matplotlib>=3.7
+pandas>=2.0
+scikit-learn>=1.2
+tqdm>=4.65
+torch>=2.0
+
+# Optional (used in pg_mgat_core for MI/correlation features when available)
+minepy>=1.2.6; platform_system != "Windows"

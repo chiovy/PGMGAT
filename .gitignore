@@ -1,0 +1,86 @@
+# Byte-compiled / optimized
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# Type checkers / linters
+.mypy_cache/
+.ruff_cache/
+.dmypy.json
+dmypy.json
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE / editor
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json.example
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs and local env
+*.log
+.env
+.env.*
+
+# ML checkpoints & large artifacts (adjust if you version checkpoints)
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Common experiment output roots (add yours if different)
+outputs/
+runs/
+checkpoints/
+wandb/
+
+# numpy dumps (uncomment if you do not want score arrays in git)
+# *.npy
+
+# Large datasets: uncomment when data is hosted elsewhere or via Git LFS
+# dataset/
